@@ -1,6 +1,9 @@
 [bootstrap.user]
 login_shell = "/bin/zsh"
 
+[bootstrap.packages]
+"brew:rorkai/App-Store-Connect-CLI" = "latest"
+
 [tools]
 vault = "latest"
 go = "latest"
