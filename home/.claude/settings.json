@@ -29,6 +29,17 @@
           }
         ]
       }
+    ],
+    "Stop": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "bun /Users/roziscoding/.claude/hooks/stop-hook/index.ts",
+            "timeout": 3000
+          }
+        ]
+      }
     ]
   },
   "respondToBashCommands": false,
