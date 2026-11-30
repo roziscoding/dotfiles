@@ -1,6 +1,9 @@
 [bootstrap.user]
 login_shell = "/bin/zsh"
 
+[bootstrap.packages]
+"brew:asc" = "latest"
+
 [tools]
 vault = "latest"
 go = "latest"
