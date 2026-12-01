@@ -7,7 +7,7 @@
   "permissions": {
     "defaultMode": "auto"
   },
-  "model": "opus",
+  "model": "fable",
   "hooks": {
     "SessionStart": [
       {
@@ -27,17 +27,6 @@
             "type": "command",
             "command": "bash '/Users/roziscoding/.claude/hooks/herdr-agent-state.sh' session",
             "timeout": 10
-          }
-        ]
-      }
-    ],
-    "Stop": [
-      {
-        "hooks": [
-          {
-            "type": "command",
-            "command": "bun /Users/roziscoding/.claude/hooks/stop-hook/index.ts",
-            "timeout": 3000
           }
         ]
       }
