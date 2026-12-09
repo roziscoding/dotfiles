@@ -97,6 +97,10 @@ cscan = "command cs scan --model gpt-daybreak-blue-latest --cyber-access-program
 # Platform-specific settings live in config.linux.toml and config.macos.toml,
 # loaded through `auto_env = true` in miserc.toml.
 
+[tasks."dot:update"]
+description = "Fetch dotfile changes from the origin and write them to this machine"
+run = ["mise dot sync", "mise dot pull", "mise dot apply"]
+
 [vars]
 # Fallback commit email for ~/.gitconfig when the SSH key comment has none.
 # Answer once per machine with `mise vars prompt email`.
