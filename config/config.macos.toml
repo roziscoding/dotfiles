@@ -4,6 +4,7 @@ login_shell = "/bin/zsh"
 [bootstrap.packages]
 "brew:asc" = "latest"
 "brew:thefuck" = "latest"
+"brew:herdr" = "latest"
 
 [tools]
 vault = "latest"
