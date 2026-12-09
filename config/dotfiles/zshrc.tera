@@ -187,6 +187,7 @@ function aws-login() {
 {%- if os() == "macos" %}
 
 alias tar=$(which gtar)
+eval $(thefuck --alias)
 {%- endif %}
 
 source <(fzf --zsh)
