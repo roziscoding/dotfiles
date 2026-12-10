@@ -5,11 +5,7 @@
     "sessionUrl": false
   },
   "permissions": {
-    "defaultMode": "auto",
-    "allow": [
-      "Bash(~/.claude/bin/openai *)",
-      "Bash(/Users/roziscoding/.claude/bin/openai *)"
-    ]
+    "defaultMode": "auto"
   },
   "hooks": {
     "SessionStart": [
