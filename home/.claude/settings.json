@@ -79,6 +79,5 @@
   "autoCompactEnabled": false,
   "inputNeededNotifEnabled": true,
   "agentPushNotifEnabled": true,
-  "voiceEnabled": true,
-  "model": "fable"
+  "voiceEnabled": true
 }
