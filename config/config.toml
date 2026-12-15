@@ -34,6 +34,7 @@ usage = "latest"
 codex = "latest"
 "npm:@openai/codex-security" = "latest"
 herdr = "latest"
+topgrade = "latest"
 
 [env]
 DOCKER_HOST = ""
